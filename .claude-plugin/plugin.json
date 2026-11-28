@@ -1,0 +1,8 @@
+{
+  "name": "metodo-builder",
+  "version": "3.3.0",
+  "description": "Lleva un proyecto de software o web con el Método Builder, de la idea a la construcción. Cada skill cubre una etapa: brief inicial, brief final, investigación, alcance, requerimientos por fase, propuesta comercial, flujogramas, prototipo navegable, y arranque de construcción (Claude Code o Lovable).",
+  "author": {
+    "name": "Wendy Mardigian Systems"
+  }
+}
